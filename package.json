@@ -12,5 +12,18 @@
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "next": "15.4.6"
-  }
+  },
+  "description": "This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).",
+  "main": "index.js",
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daniel86767/perfumaria_imperium.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/daniel86767/perfumaria_imperium/issues"
+  },
+  "homepage": "https://github.com/daniel86767/perfumaria_imperium#readme"
 }
